@@ -140,6 +140,10 @@ Anything else, such as a reply that helped or a section you never read, goes in 
 
 **If you find decipher useful, please star the repo.** It helps other engineers who review agent-written specs find it.
 
+## Author
+
+decipher is made by [Amir Karimi](https://amirkarimi.org).
+
 ## License
 
 [MIT](LICENSE)
